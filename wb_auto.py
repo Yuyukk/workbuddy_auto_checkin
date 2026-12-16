@@ -375,6 +375,7 @@ def main():
         "Authorization": "Bearer %s" % token,
         "Content-Type": "application/json",
         "User-Agent": "WorkBuddy",
+        "X-User-Id": os.environ.get("WB_USER_ID", ""),
     }
 
     log("=== 1/2 签到 ===")

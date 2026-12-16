@@ -376,6 +376,7 @@ def main():
         "Content-Type": "application/json",
         "User-Agent": "WorkBuddy",
         "X-User-Id": os.environ.get("WB_USER_ID", ""),
+        "X-Domain": os.environ.get("WB_DOMAIN", ""),
     }
 
     log("=== 1/2 签到 ===")
